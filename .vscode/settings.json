@@ -1,0 +1,29 @@
+{
+  "[dart]": {
+    "editor.codeActionsOnSave": {
+      "quickfix.insertSemicolon": "explicit",
+      "source.fixAll": "explicit"
+    },
+    "editor.defaultFormatter": "Dart-Code.dart-code",
+    "editor.formatOnSave": true,
+    "editor.rulers": [
+      80
+    ],
+    "editor.selectionHighlight": false
+  },
+  "dart.closingLabels": true,
+  "dart.closingLabelsPrefix": " >> ",
+  "dart.closingLabelsTextStyle": "italic",
+  "files.exclude": {
+    "**/.DS_Store": false,
+    "**/.git": false,
+    "**/.hg": false,
+    "**/.plugin_symlinks": false,
+    "**/.svn": false,
+    "**/.symlinks": false,
+    "**/flutter/ephemeral": false,
+    "**/Flutter/ephemeral": false,
+    "**/Thumbs.db": false
+  },
+  "files.trimTrailingWhitespace": true
+}
