@@ -1,2 +1,11 @@
 [tools]
 flutter = "3.47.2-stable"
+
+[tasks.build_runner]
+run = "dart run build_runner build --delete-conflicting-outputs"
+
+[tasks.format]
+run = "dart format --output=none --set-exit-if-changed ."
+
+[tasks.analyze]
+run = "flutter analyze"
