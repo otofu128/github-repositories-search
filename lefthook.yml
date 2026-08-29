@@ -1,0 +1,17 @@
+# https://github.com/evilmartians/lefthook
+
+pre-commit:
+  parallel: false
+  commands:
+    format-check:
+      glob: "**/*.dart"
+      exclude: '\.(g|freezed|gr)\.dart$'
+      run: mise exec -- dart format --set-exit-if-changed {staged_files}
+    analyze:
+      glob: "**/*.{dart,yaml}"
+      run: mise exec -- flutter analyze
+
+pre-push:
+  commands:
+    test:
+      run: mise exec -- flutter test
